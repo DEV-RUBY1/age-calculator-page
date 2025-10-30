@@ -1,0 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+* {
+  font-family: "Outfit", sans-serif;
+}
+
+/* md:flex-col fixed top-[32px] left-[32px] w-[96px] h-[650px] */
+/* md:pl-7.5 pt-75 */
